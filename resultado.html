@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resultado</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+    <h2>Resultado</h2>
+
+    <p>Nombre: {{ nombre }}</p>
+    <p>Total sin descuento: ${{ total }}</p>
+    <p>Total a pagar con descuento: ${{ total_final }}</p>
+
+    <a href="/">Volver al menú</a>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h1>Inicio de sesión</h1>
+
+    <form method="POST">
+
+        <label>Ingresa tu nombre</label><br>
+        <input type="text" name="nombre" value="{{ nombre }}" required><br>
+
+        <label>Ingresa tu contraseña</label><br>
+        <input type="password" name="password" value="{{ password }}" required><br><br>
+
+        <button type="submit" class="btn-azul">Ingresar</button>
+    </form>
+
+    {% if mensaje %}
+        <hr style="width:60%; margin:30px auto;">
+        <p>{{ mensaje }}</p>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
